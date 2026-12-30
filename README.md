@@ -1,2 +1,3 @@
-# 3012_01
-# 3012_01
+# Welcome to Blitzy
+
+Prints "Welcome to Blitzy" to stdout. Run with `node index.js`.
